@@ -1,4 +1,4 @@
-const CONFIG={companyName:"MAHARLIKA",contactEmail:"hello@example.com",accent:"#00e5ff"};
+const CONFIG={companyName:"MAHARLIKA",contactEmail:"emrysalaric84@gmail.com",accent:"#00e5ff"};
 document.documentElement.style.setProperty("--cyan",CONFIG.accent);
 const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 const menu=document.querySelector(".menu"),nav=document.getElementById("nav");
